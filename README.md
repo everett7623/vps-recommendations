@@ -7,7 +7,7 @@
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.vps-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
-> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-26）
+> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-27）
 > 如果这个项目对你有帮助，请点个 Star ⭐ 支持一下！
 >
 > 💡 **更全的图文评测、晚高峰实测与选购指南请访问：** [VPSKnow.com/vps-recommendations](https://www.vpsknow.com/vps-recommendations)
@@ -103,7 +103,7 @@
 | **Neburst** | 香港/日本/新加坡/台湾/韩国/美国 | 三网优化 / EPYC / NVMe | $29.9/月起（东京） | [官网直达](https://go.uukk.de/neburst) |
 | **CloudSilk** | 德国法兰克福/美国圣何塞 | 9929 / 4837 / 大陆优化 | ¥89/月起 | [官网直达](https://go.uukk.de/cloudsilk) |
 | **Tudcloud** | 香港/美国西雅图 | CN2 / AS4837 / 9929·CMIN2 | $5/月起（香港） | [官网直达](https://go.uukk.de/tudcloud) |
-| **六六云** | 香港/日本/韩国/美国/英国/德国/菲律宾 | 原生 IP / 双 ISP / CN2·9929·4837·CMI | ¥45/月起 | [官网直达](https://go.uukk.de/666clouds) |
+| **六六云** | 香港/日本/韩国/美国/英国/德国/菲律宾 | 原生 IP / 双 ISP / CN2·9929·4837·CMI（德国双 ISP 已实测） | ¥45/月起 | [官网直达](https://go.uukk.de/666clouds) |
 | **Yunyoo 云悠** | 香港/日本/台湾/美国/英国/德国 | CMIN2+9929 / CN2 / 4837 / IIJ / ISP | ¥15.99/月起（库存随产品组变化） | [官网直达](https://go.uukk.de/yunyoo) |
 | **SadIDC 伤心的云** | 香港/美国/中国大陆/日本 | Los.4837 Lv1 / 三网 AS4837 / AI 风险 | ¥18.88/月起（美国） | [官网直达](https://go.uukk.de/sadidc) |
 | **SaltyFish（SnapStack）** | 德国法兰克福/美国圣何塞/荷兰阿姆斯特丹 | CN2 GIA / AS10099 (9929) / AS4837 | $5.50/月起（库存待核） | [官网直达](https://go.uukk.de/saltyfish) |
@@ -252,6 +252,13 @@
 
 | 测评 | 关注点 | 链接 |
 |---|---|---|
+| Akamai (Linode) 西雅图（8GB $48/月）测评 | $48/月 · 7.0G NVMe / GB6 3628 / Net.Coffee 82 / 国内 7/13 丢包 / CF 98 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-seattle-8gb-review/) |
+| Akamai (Linode) 弗里蒙特（8GB $48/月）测评 | $48/月 · 硅谷 1ms / 旧代 7642 / 40.6k IOPS / 老段 IPPure 66% / CF 96 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-fremont-8gb-review/) |
+| Akamai (Linode) 洛杉矶（8GB $48/月）测评 | $48/月 · 本地 6G 口 / 94.1k IOPS / Scamalytics 23 / 联通 410ms / CF 98 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-los-angeles-8gb-review/) |
+| Akamai (Linode) 新加坡（8GB $48/月）测评 | $48/月 · 7 大全解 / 狮城 6.8G / 移动 49ms / 电联绕路 / CF 98 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-singapore-8gb-review/) |
+| Akamai (Linode) 大阪（8GB $48/月）测评 | $48/月 · 10.8G NVMe / EPYC 7713 / 93.8k IOPS / 电联绕路 / CF 97 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-osaka-8gb-review/) |
+| Akamai (Linode) 东京 Tokyo 2（8GB $48/月）测评 | $48/月 · 移动 37ms / 5.4G 大口 / 零超售 / 电联 511ms / CF 98 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-tokyo-8gb-review/) |
+| 六六云 666Clouds 德国双 ISP（¥50/月）测评 | ¥50/月 · 双 100 分 / CF 68 直开 Claude / 千兆欧口 / 4K 限速 | [查看测评](https://www.vpsknow.com/reviews/vps/666clouds-de-isp-50m-review/) |
 | ColoCrossing 洛杉矶 1GB KVM（$11.11/年）测评 | $11.11/年 · 30G SSD / 开放 VT-x / 20TB / Cogent 晚高峰丢包 | [查看测评](https://www.vpsknow.com/reviews/vps/ccs-la-11-11y-review/) |
 | Yinnet 荫云香港双 ISP VPS ②（$14/月 HGC）测评 | $14/月 · 香港双 ISP / 五库家宽 / IPPure 3% / 禁 80/443 · 亚太稳 | [查看测评](https://www.vpsknow.com/reviews/vps/yinnet-hk-vps2-review/) |
 | Yinnet 荫云日本双 ISP VPS ②（$14/月 IIJ）测评 | $14/月 · 东京双 ISP / IPPure 5% / CF 61 / 08:00 vs 20:00 IIJ | [查看测评](https://www.vpsknow.com/reviews/vps/yinnet-jp-vps2-review/) |
