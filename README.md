@@ -3,11 +3,11 @@
 ![GitHub last commit](https://img.shields.io/github/last-commit/everett7623/vps-recommendations-2026)
 ![Stars](https://img.shields.io/github/stars/everett7623/vps-recommendations-2026?style=social)
 ![Forks](https://img.shields.io/github/forks/everett7623/vps-recommendations-2026?style=social)
-![Included](https://img.shields.io/badge/Included-87%20Providers-informational)
+![Included](https://img.shields.io/badge/Included-88%20Providers-informational)
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.vps-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
-> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-27）
+> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 88 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-28）
 > 如果这个项目对你有帮助，请点个 Star ⭐ 支持一下！
 >
 > 💡 **更全的图文评测、晚高峰实测与选购指南请访问：** [VPSKnow.com/vps-recommendations](https://www.vpsknow.com/vps-recommendations)
@@ -57,7 +57,7 @@
 | 服务商 | 线路与机房特点 | 状态 | 测评 | 购买 |
 |---|---|---|---|---|
 | **DMIT** | LAX Eyeball $39.9/年 / 6 个月双时段复测 / 晚高峰 9929·CMIN2 零丢包 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/dmit-vps-review/) | [官网直达](https://go.uukk.de/dmit) |
-| **BandwagonHost** | 10G KVM PROMO / 存量老套餐 / 普通线路 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/bandwagonhost-10g-kvm-promo-review/) | [官网直达](https://go.uukk.de/bwg) |
+| **BandwagonHost** | 10G KVM $18.74/年 / 6 个月双时段复测 / 32k IOPS + LA 7.15G | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/bandwagonhost-10g-kvm-promo-review/) | [官网直达](https://go.uukk.de/bwg) |
 | **LightLayer** | 圣何塞优化网络 SJ-VP04-L / 电信 CN2·移动 CMIN2 稳 / 联通晚切 TATA | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/lightlayer-sj-vp04-l-review/) | [官网直达](https://go.uukk.de/lightlayer) |
 | **VMRack** | 洛杉矶 1C2G Base / 三网优化 / 晚高峰观察 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/vmrack-l3-vps-1c2g-base-review/) | [官网直达](https://go.uukk.de/vmrack) |
 | **干杯CLOUD** | 加州 AT&T 家宽 / AI 与流媒体首测 / 禁建站不退款 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/ganbei-cloud-us-residential-vps-review/) | [官网直达](https://go.uukk.de/ganbei) |
@@ -131,13 +131,14 @@
 
 欧洲、美国大厂与老牌云主机，适合建站、开发机与长期稳定运行，国内回程多为普通线路。
 
-共 17 家。
+共 18 家。
 
 | 服务商 | 地区 | 特点 | 参考价格 | 购买 |
 |---|---|---|---|---|
 | **Alwyzon** | 奥地利（维也纳） | AMD EPYC / DDR5 ECC / NVMe / 20TB 流量 | €4.49/月起（不含 VAT） | [官网直达](https://go.uukk.de/alwyzon) |
 | **Hetzner** | 德国/芬兰/美国/新加坡 | AMD EPYC / 欧洲多区域 | €4-500/月 | [官网直达](https://go.uukk.de/hetzner) |
-| **Netcup** | 新加坡/德国/荷兰/美国/奥地利 | 德国品质 / 免税 / 独享核心 | €2-50/月 | [官网直达](https://go.uukk.de/netcup) |
+| **Netcup** | 新加坡/德国/荷兰/美国/奥地利 | 德国品质 / 免税 / 双栈千兆（DE €1 piko 已实测） | €2-50/月（活动 €1/月起） | [官网直达](https://go.uukk.de/netcup) |
+| **FREAKHOSTING** | 美国（洛杉矶/达拉斯/阿什本）/英国/德国等 | Ryzen 9 7950X / 50G NVMe / 10G（LA 已实测，不退款） | €2.49/月起（Premium €5.99/月起） | [官网直达](https://go.uukk.de/freakhosting) |
 | **Rabisu** | 土耳其/保加利亚/巴基斯坦/英国/德国/爱尔兰/美国/加拿大/澳大利亚/新加坡/香港 | 多地区 VPS / Aydin VPS x4 / 2C4G 40GB NVMe | $2.99/月起 | [官网直达](https://go.uukk.de/rabisu) |
 | **UpCloud** | 新/澳/美/英/德/荷/芬兰/瑞典等12国 | MaxIOPS SSD / 企业级稳定 | $7-200/月 | [官网直达](https://go.uukk.de/upcloud) |
 | **Vultr** | 日/韩/新/印/澳/美/英/德/荷等20国34机房 | 按小时计费 / 大厂 / 多机房 | $2.50-640/月 | [官网直达](https://go.uukk.de/vultr) |
@@ -252,6 +253,11 @@
 
 | 测评 | 关注点 | 链接 |
 |---|---|---|
+| FREAKHOSTING 洛杉矶 Premium VPS PVPS-1（€5.99/月）测评 | €5.99/月 · 7950X3D / 140k IOPS / LA 8.59G / VPS 不退款 / CF 95 | [查看测评](https://www.vpsknow.com/reviews/vps/freakhosting-la-pvps1-review/) |
+| Netcup 德国纽伦堡 VPS piko G11s（€1/月）测评 | €1/月 · 30G 29.8k / 双栈千兆零衰减 / IPv6 解锁 / CF 98 | [查看测评](https://www.vpsknow.com/reviews/vps/netcup-de-piko-1eur-review/) |
+| Akamai (Linode) 悉尼（8GB $48/月）测评 | $48/月 · 104k IOPS / 仅 ~1G 口 / 广移动 134ms / Scamalytics 63 / 8/13 丢包 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-sydney-8gb-review/) |
+| Akamai (Linode) 伦敦（8GB $48/月）测评 | $48/月 · 纽约 3G 口 / 9.1G 盘 / 仅 3/13 丢包 / Gemini 屏蔽 / CF 97 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-london-8gb-review/) |
+| Akamai (Linode) 法兰克福（8GB $48/月）测评 | $48/月 · 9 机房性能第 1 / GB6 4687 / 12 GB/s 盘 / Net.Coffee 83 / CF 97 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-frankfurt-8gb-review/) |
 | Akamai (Linode) 西雅图（8GB $48/月）测评 | $48/月 · 7.0G NVMe / GB6 3628 / Net.Coffee 82 / 国内 7/13 丢包 / CF 98 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-seattle-8gb-review/) |
 | Akamai (Linode) 弗里蒙特（8GB $48/月）测评 | $48/月 · 硅谷 1ms / 旧代 7642 / 40.6k IOPS / 老段 IPPure 66% / CF 96 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-fremont-8gb-review/) |
 | Akamai (Linode) 洛杉矶（8GB $48/月）测评 | $48/月 · 本地 6G 口 / 94.1k IOPS / Scamalytics 23 / 联通 410ms / CF 98 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-los-angeles-8gb-review/) |
@@ -287,7 +293,7 @@
 | Bytevirt 日本 ISP VPS 测评 | AS2497 IIJ / 日本 ISP 出口 / 普通回程 | [查看测评](https://www.vpsknow.com/reviews/vps/bytevirt-vps-512-kvm-isp-jp-review/) |
 | Lightlayer 圣何塞 SJ-VP04-L（优化网络）测评 | 电信 CN2 GIA / 移动 CMIN2 / 联通晚高峰绕路 | [查看测评](https://www.vpsknow.com/reviews/vps/lightlayer-sj-vp04-l-review/) |
 | DMIT LAX.AN4.EB.WEE（$39.90/年）6 个月复测 | 晚高峰 0% 丢包 / 9929 / CMIN2 / 142 天稳跑 | [查看测评](https://www.vpsknow.com/reviews/vps/dmit-vps-review/) |
-| 搬瓦工低价老套餐测评 | 续费价格 / 老套餐价值 / 普通回程 | [查看测评](https://www.vpsknow.com/reviews/vps/bandwagonhost-10g-kvm-promo-review/) |
+| 搬瓦工 10G KVM（$18.74/年绝版老款）6 个月复测 | 6 个月复测 · $18.74/年 / 32k IOPS / LA 7.15G / 6 大全解 / CF 91 | [查看测评](https://www.vpsknow.com/reviews/vps/bandwagonhost-10g-kvm-promo-review/) |
 | VMRACK 洛杉矶三网精品测评 | 三网回程 / IP 质量 / 晚高峰待补 | [查看测评](https://www.vpsknow.com/reviews/vps/vmrack-l3-vps-1c2g-base-review/) |
 | LisaHost 双 ISP 住宅 IP VPS 测评 | 双 ISP 住宅 IP / AI 固定出口 / 9929 / CMIN2 | [查看测评](https://www.vpsknow.com/reviews/vps/lisahost-us-9929-dual-isp-residential-vps-lite-review/) |
 | Hetzner 德国 CX22（€4.49/月存量）6 个月复测 | 6 个月复测 · 欧洲 7G / 3.73 GB/s 盘 / 25 口 / CF 98/100 拦 Claude | [查看测评](https://www.vpsknow.com/reviews/vps/hetzner-cx22-review/) |

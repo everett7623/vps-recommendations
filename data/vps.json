@@ -1,13 +1,13 @@
 {
-  "version": "2026-12-27",
+  "version": "2026-12-28",
   "source": "VPSKnow (https://www.vpsknow.com/vps-recommendations)",
   "stats": [
     {
-      "value": "87",
+      "value": "88",
       "label": "收录服务商"
     },
     {
-      "value": "40",
+      "value": "45",
       "label": "篇实测测评"
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "BandwagonHost",
       "url": "https://go.uukk.de/bwg",
-      "desc": "10G KVM PROMO / 存量老套餐 / 普通线路",
+      "desc": "10G KVM $18.74/年 / 6 个月双时段复测 / 32k IOPS + LA 7.15G",
       "badge": "已实测",
       "reviewUrl": "https://www.vpsknow.com/reviews/vps/bandwagonhost-10g-kvm-promo-review/"
     },
@@ -678,14 +678,26 @@
         "name": "Netcup",
         "url": "https://go.uukk.de/netcup",
         "regionText": "新加坡/德国/荷兰/美国/奥地利",
-        "feature": "德国品质 / 免税 / 独享核心",
-        "price": "€2-50/月",
+        "feature": "德国品质 / 免税 / 双栈千兆（DE €1 piko 已实测）",
+        "price": "€2-50/月（活动 €1/月起）",
         "codes": [
           "sg",
           "de",
           "nl",
           "us",
           "at"
+        ]
+      },
+      {
+        "name": "FREAKHOSTING",
+        "url": "https://go.uukk.de/freakhosting",
+        "regionText": "美国（洛杉矶/达拉斯/阿什本）/英国/德国等",
+        "feature": "Ryzen 9 7950X / 50G NVMe / 10G（LA 已实测，不退款）",
+        "price": "€2.49/月起（Premium €5.99/月起）",
+        "codes": [
+          "us",
+          "gb",
+          "de"
         ]
       },
       {
@@ -1408,6 +1420,56 @@
   ],
   "reviewTracks": [
     {
+      "title": "FREAKHOSTING 洛杉矶 Premium VPS PVPS-1（€5.99/月）测评",
+      "desc": "记录洛杉矶 1C Ryzen 9 7950X3D / 2G DDR5 / 50G NVMe / 10Gbps 不限流纯 IPv4（€5.99/月、年付 €5.09/月，商家长期送测，AS215703）昼夜双时段实测：单核 GB6 2399、4K 140.5k IOPS / 64M fsync 1024 MB/s、LA 本地 8.59 Gbps；同时披露 VPS 不可退款、LA 无防火墙面板、Cogent 普通线广移绕路 ~308ms 与 CF 95 拦 Claude。",
+      "focus": [
+        "€5.99/月 · 7950X3D",
+        "140k IOPS / LA 8.59G",
+        "VPS 不退款 / CF 95"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/freakhosting-la-pvps1-review/"
+    },
+    {
+      "title": "Netcup 德国纽伦堡 VPS piko G11s（€1/月）测评",
+      "desc": "记录德国纽伦堡 1C / 1G+2G Swap / 30G / 1Gbps 双栈（€1/月限时活动款，AS197540）昼夜双时段实测：带载 Docker 稳跑 13 天 0% Steal、4K 29.8k IOPS / 1M 1.46 GB/s、双栈欧口与纽约破 1 Gbps 晚高峰零衰减、IPv6 解锁完整 Netflix/Disney+；但单核 640 偏弱、国内晚高峰 4/13 丢包且 CF 98 拦 Claude。",
+      "focus": [
+        "€1/月 · 30G 29.8k",
+        "双栈千兆零衰减",
+        "IPv6 解锁 / CF 98"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/netcup-de-piko-1eur-review/"
+    },
+    {
+      "title": "Akamai (Linode) 悉尼（8GB $48/月）测评",
+      "desc": "记录悉尼 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：拿下 9 机房第一 4K 104k IOPS 与广州移动 134ms；但本地带宽仅 ~938 Mbps 千兆级、Scamalytics 63 高风险居 9 机房之首、Netflix 失败、8/13 丢包且 CF 98 拦 Claude。",
+      "focus": [
+        "$48/月 · 104k IOPS",
+        "仅 ~1G 口 / 广移动 134ms",
+        "Scamalytics 63 / 8/13 丢包"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-sydney-8gb-review/"
+    },
+    {
+      "title": "Akamai (Linode) 伦敦（8GB $48/月）测评",
+      "desc": "记录伦敦 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：GB6 3668、9.10 GB/s NVMe、纽约双栈 3.02G（74ms）且晚高峰 ping.pe 仅 3/13 大陆测点丢包居 9 机房最轻；但双栈 Gemini 屏蔽、YouTube 禁会员、电信 261–280ms 且 CF 97 拦 Claude。",
+      "focus": [
+        "$48/月 · 纽约 3G 口",
+        "9.1G 盘 / 仅 3/13 丢包",
+        "Gemini 屏蔽 / CF 97"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-london-8gb-review/"
+    },
+    {
+      "title": "Akamai (Linode) 法兰克福（8GB $48/月）测评",
+      "desc": "记录法兰克福 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：拿下 9 机房算力/磁盘双料第一（GB6 4687、512K 12.08 GB/s NVMe）、欧洲 6.3G 枢纽、Net.Coffee 83 纯净且京电信 145ms；但广播 DE、云厂 6/13 丢包且 CF 97 拦 Claude。",
+      "focus": [
+        "$48/月 · 9 机房性能第 1",
+        "GB6 4687 / 12 GB/s 盘",
+        "Net.Coffee 83 / CF 97"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-frankfurt-8gb-review/"
+    },
+    {
       "title": "Akamai (Linode) 西雅图（8GB $48/月）测评",
       "desc": "记录西雅图 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：美西三机房算力/磁盘/IP 三料第一（GB6 3628、NVMe 4K 95.2k IOPS / 1M 7.00 GB/s、IPPure 32% / Net.Coffee 82）；但国内绕行致沪联通 427ms、7/13 丢包且 CF 98 拦 Claude。",
       "focus": [
@@ -1758,12 +1820,12 @@
       "href": "https://www.vpsknow.com/reviews/vps/dmit-vps-review/"
     },
     {
-      "title": "搬瓦工低价老套餐测评",
-      "desc": "记录搬瓦工 BandwagonHost 10G KVM PROMO 这类存量小鸡，重点看续费价值、普通线路、轻量用途和是否值得继续持有。",
+      "title": "搬瓦工 10G KVM（$18.74/年绝版老款）6 个月复测",
+      "desc": "保留 2026-06 首测 6 图并补齐 12-20 昼夜双时段、YABS 与真 Chrome 复验（AS25820）：升级 Debian 13 + SierraForest、4K 翻倍至 32.2k IOPS / 1M 3.71 GB/s、LA 跃升至 4.77/7.15 Gbps、IPv4 恢复 Netflix 6 大全解且晚高峰 YT 4K 25M 直播；但 512M 极小内存、普通回程且 CF 91 拦 Claude。",
       "focus": [
-        "续费价格",
-        "老套餐价值",
-        "普通回程"
+        "6 个月复测 · $18.74/年",
+        "32k IOPS / LA 7.15G",
+        "6 大全解 / CF 91"
       ],
       "href": "https://www.vpsknow.com/reviews/vps/bandwagonhost-10g-kvm-promo-review/"
     },
@@ -1798,5 +1860,5 @@
       "href": "https://www.vpsknow.com/reviews/vps/hetzner-cx22-review/"
     }
   ],
-  "total": 87
+  "total": 88
 }
