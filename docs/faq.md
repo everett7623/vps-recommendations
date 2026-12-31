@@ -36,4 +36,8 @@ NAT VPS 与其他用户共享一个 IPv4 地址，通过端口转发访问，没
 
 ## 发现商家跑路 / 涨价 / 数据错误怎么办？
 
-请到 VPSKnow 站内反馈，或在本仓库开 Issue 说明商家名与证据。确认后会先在 VPSKnow 源头修正/下架，次日同步到本清单。
+请到 VPSKnow 站内反馈，或在 [本仓库 Issues](https://github.com/everett7623/vps-recommendations/issues/new) 说明商家名与证据。确认后会先在 VPSKnow 源头修正/下架，次日同步到本清单。
+
+## 有相关的机场推荐清单吗？
+
+有，同系列的 [everett7623/airport-recommendations](https://github.com/everett7623/airport-recommendations) 也每日自动同步自 VPSKnow。

@@ -6,7 +6,7 @@
 
 `.github/workflows/sync.yml`，每天 01:37 UTC（09:37 Asia/Shanghai）运行，也可手动 `workflow_dispatch` 触发（支持 dry-run 预览）。
 
-流程：checkout 本仓库 → 校验 Secret → checkout 私有源仓到 `_vpsknow/` → `node scripts/sync-from-vpsknow.js` 解析 `src/data/vpsProviders.ts` 生成 `data/vps.json` → `node scripts/generate-readme.js` 生成 README → `node scripts/validate-json.js` 校验 → 有变化才 commit & push。
+流程：checkout 本仓库 → 校验 Secret → checkout 私有源仓到 `_vpsknow/` → `node scripts/sync-from-vpsknow.js`（Node 24 原生 TS 导入 `src/data/vpsProviders.ts`，兼容 `buildVpsStats`）生成 `data/vps.json` → `node scripts/generate-readme.js` 生成 README → `node scripts/validate-json.js` 校验 → 有变化才 commit & push。
 
 ## 需要配置的 Secrets
 
@@ -15,7 +15,7 @@
 | Secret | 值 | 说明 |
 |---|---|---|
 | `VPSKNOW_SOURCE_REPO` | `everett7623/vpsknow` | 私有源仓库 |
-| `VPSKNOW_SYNC_TOKEN` | 与 airport-recommendations-2026 相同的 Token | 需对私有源仓有只读权限（fine-grained PAT 只给 Contents: Read 即可） |
+| `VPSKNOW_SYNC_TOKEN` | 与 airport-recommendations 相同的 Token | 需对私有源仓有只读权限（fine-grained PAT 只给 Contents: Read 即可） |
 | `VPSKNOW_SOURCE_REF` | 可选，默认 `main` | 源仓分支/标签 |
 | `VPSKNOW_DATA_PATH` | 可选，默认 `src/data/vpsProviders.ts` | 源数据文件路径 |
 

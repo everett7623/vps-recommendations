@@ -43,23 +43,31 @@ const categoryTable = (list) => [
 const categoryNames = Object.keys(data.categories);
 const lines = [];
 
-lines.push('# VPS 推荐清单（2026）｜亚洲优化 / 家宽 ISP / 低价年付 / 免费 VPS');
+const REPO_PATH = 'everett7623/vps-recommendations';
+const LEGACY_VISITOR_ID = 'everett7623.vps-recommendations-2026';
+const dataYear = (data.version || '').slice(0, 4);
+const DISPLAY_YEAR = /^\d{4}$/.test(dataYear) && Number(dataYear) >= 2027 ? dataYear : '2027';
+
+lines.push(`# VPS 推荐清单（${DISPLAY_YEAR}）｜亚洲优化 / 家宽 ISP / 低价年付 / 免费 VPS`);
 lines.push('');
-lines.push('![GitHub last commit](https://img.shields.io/github/last-commit/everett7623/vps-recommendations-2026)');
-lines.push('![Stars](https://img.shields.io/github/stars/everett7623/vps-recommendations-2026?style=social)');
-lines.push('![Forks](https://img.shields.io/github/forks/everett7623/vps-recommendations-2026?style=social)');
+lines.push(`![GitHub last commit](https://img.shields.io/github/last-commit/${REPO_PATH})`);
+lines.push(`![Stars](https://img.shields.io/github/stars/${REPO_PATH}?style=social)`);
+lines.push(`![Forks](https://img.shields.io/github/forks/${REPO_PATH}?style=social)`);
 lines.push(`![Included](https://img.shields.io/badge/Included-${data.total}%20Providers-informational)`);
-lines.push('![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.vps-recommendations-2026)');
+lines.push(`![Reviews](https://img.shields.io/badge/Reviews-${data.reviewTracks.length}%20Published-success)`);
+lines.push(`![Updated](https://img.shields.io/badge/Data-${encodeURIComponent(data.version)}-blue)`);
+lines.push(`![Visitors](https://visitor-badge.laobi.icu/badge?page_id=${LEGACY_VISITOR_ID})`);
 lines.push('[![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)');
 lines.push('');
-lines.push(`> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 ${data.total} 家服务商、${categoryNames.length} 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 ${data.version}）`);
+lines.push(`> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 **${data.total}** 家服务商、**${categoryNames.length}** 个线路与用途分类、**${data.reviewTracks.length}** 篇公开实测入口 | 每日自动同步自 VPSKnow（数据版本 \`${data.version}\`）`);
 lines.push('> 如果这个项目对你有帮助，请点个 Star ⭐ 支持一下！');
 lines.push('>');
 lines.push('> 💡 **更全的图文评测、晚高峰实测与选购指南请访问：** [VPSKnow.com/vps-recommendations](https://www.vpsknow.com/vps-recommendations)');
+lines.push(`> 🛠️ **发现涨价/失效/跑路？** [提交 Issue 反馈](https://github.com/${REPO_PATH}/issues/new) · 详见 [收录与风险口径](docs/methodology.md)`);
 lines.push('');
 lines.push('![OG Preview](public/og-image.svg)');
 lines.push('');
-lines.push('**关键词：** VPS推荐、VPS测评、CN2 GIA、AS9929、CMIN2、家宽VPS、住宅IP、NAT VPS、免费VPS、低价VPS、年付VPS、香港VPS、日本VPS、美国VPS、独立服务器、Seedbox、2026 VPS推荐');
+lines.push(`**关键词：** VPS推荐、VPS测评、CN2 GIA、AS9929、CMIN2、家宽VPS、住宅IP、NAT VPS、免费VPS、低价VPS、年付VPS、香港VPS、日本VPS、美国VPS、独立服务器、Seedbox、${DISPLAY_YEAR} VPS推荐`);
 lines.push('');
 lines.push('---');
 lines.push('');
@@ -67,6 +75,7 @@ lines.push('## 📋 目录导航');
 lines.push('');
 lines.push('- [⚡ 快速选择指南](#-快速选择指南)');
 lines.push('- [🏆 本期主推](#-本期主推)');
+if (data.residential?.length) lines.push('- [🏠 家宽 / ISP 精选](#-家宽--isp-精选)');
 for (const name of categoryNames) {
   const meta = CATEGORY_META[name] || { icon: '📦' };
   lines.push(`- [${meta.icon} ${name}](#${anchor(`${meta.icon} ${name}`)})`);
@@ -74,6 +83,7 @@ for (const name of categoryNames) {
 lines.push('- [🧪 实测测评入口](#-实测测评入口)');
 lines.push('- [📐 测评标准](#-测评标准)');
 lines.push('- [❓ 常见问题与说明](#-常见问题与说明)');
+lines.push('- [🔗 相关项目](#-相关项目)');
 lines.push('');
 lines.push('---');
 lines.push('');
@@ -99,6 +109,17 @@ lines.push(cardTable(data.featured));
 lines.push('');
 lines.push('---');
 lines.push('');
+
+if (data.residential?.length) {
+  lines.push('## 🏠 家宽 / ISP 精选');
+  lines.push('');
+  lines.push('适合 AI 服务、流媒体解锁与对 IP 属性敏感的场景。**注意：** 「住宅 IP / 双 ISP / ISP ASN」并非同一概念，部分商家禁止 80/443 建站或不提供退款，购买前务必先看条款与实测证据。');
+  lines.push('');
+  lines.push(cardTable(data.residential));
+  lines.push('');
+  lines.push('---');
+  lines.push('');
+}
 
 for (const name of categoryNames) {
   const meta = CATEGORY_META[name] || { icon: '📦', intro: '' };
@@ -146,6 +167,14 @@ lines.push('- **价格准吗？** 表中价格为收录时的参考口径，商�
 lines.push('- **链接是推广链接吗？** 部分「官网直达」链接为推广（affiliate）短链，通过它购买可能为 VPSKnow 带来佣金，不影响你的价格；收录与排序不以佣金为唯一标准，实测状态如实标注「已实测 / 待实测」。');
 lines.push('- **待实测是什么意思？** 该商家已收录但尚未完成 VPSKnow 实测流程，线路与 IP 属性以商家宣称为准，购买前请自行核实。');
 lines.push('- **更多问题**：见 [docs/faq.md](docs/faq.md)。');
+lines.push('');
+lines.push('---');
+lines.push('');
+lines.push('## 🔗 相关项目');
+lines.push('');
+lines.push('- [VPSKnow 官网](https://www.vpsknow.com) · [VPS 推荐榜单](https://www.vpsknow.com/vps-recommendations) · [IP 工具箱](https://www.vpsknow.com/ip-check)');
+lines.push('- [机场推荐清单（everett7623/airport-recommendations）](https://github.com/everett7623/airport-recommendations)');
+lines.push('- [收录与风险口径](docs/methodology.md) · [常见问题](docs/faq.md) · [每日同步说明](docs/sync-setup.md)');
 lines.push('');
 lines.push('---');
 lines.push('');

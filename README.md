@@ -1,20 +1,23 @@
-# VPS 推荐清单（2026）｜亚洲优化 / 家宽 ISP / 低价年付 / 免费 VPS
+# VPS 推荐清单（2027）｜亚洲优化 / 家宽 ISP / 低价年付 / 免费 VPS
 
-![GitHub last commit](https://img.shields.io/github/last-commit/everett7623/vps-recommendations-2026)
-![Stars](https://img.shields.io/github/stars/everett7623/vps-recommendations-2026?style=social)
-![Forks](https://img.shields.io/github/forks/everett7623/vps-recommendations-2026?style=social)
+![GitHub last commit](https://img.shields.io/github/last-commit/everett7623/vps-recommendations)
+![Stars](https://img.shields.io/github/stars/everett7623/vps-recommendations?style=social)
+![Forks](https://img.shields.io/github/forks/everett7623/vps-recommendations?style=social)
 ![Included](https://img.shields.io/badge/Included-96%20Providers-informational)
+![Reviews](https://img.shields.io/badge/Reviews-51%20Published-success)
+![Updated](https://img.shields.io/badge/Data-2026-12-31-blue)
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.vps-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
-> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 96 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-31）
+> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 **96** 家服务商、**8** 个线路与用途分类、**51** 篇公开实测入口 | 每日自动同步自 VPSKnow（数据版本 `2026-12-31`）
 > 如果这个项目对你有帮助，请点个 Star ⭐ 支持一下！
 >
 > 💡 **更全的图文评测、晚高峰实测与选购指南请访问：** [VPSKnow.com/vps-recommendations](https://www.vpsknow.com/vps-recommendations)
+> 🛠️ **发现涨价/失效/跑路？** [提交 Issue 反馈](https://github.com/everett7623/vps-recommendations/issues/new) · 详见 [收录与风险口径](docs/methodology.md)
 
 ![OG Preview](public/og-image.svg)
 
-**关键词：** VPS推荐、VPS测评、CN2 GIA、AS9929、CMIN2、家宽VPS、住宅IP、NAT VPS、免费VPS、低价VPS、年付VPS、香港VPS、日本VPS、美国VPS、独立服务器、Seedbox、2026 VPS推荐
+**关键词：** VPS推荐、VPS测评、CN2 GIA、AS9929、CMIN2、家宽VPS、住宅IP、NAT VPS、免费VPS、低价VPS、年付VPS、香港VPS、日本VPS、美国VPS、独立服务器、Seedbox、2027 VPS推荐
 
 ---
 
@@ -22,6 +25,7 @@
 
 - [⚡ 快速选择指南](#-快速选择指南)
 - [🏆 本期主推](#-本期主推)
+- [🏠 家宽 / ISP 精选](#-家宽--isp-精选)
 - [🚀 亚洲优化](#亚洲优化)
 - [🏠 家宽 / ISP](#家宽-isp)
 - [☁️ 欧美云主机](#欧美云主机)
@@ -33,6 +37,7 @@
 - [🧪 实测测评入口](#-实测测评入口)
 - [📐 测评标准](#-测评标准)
 - [❓ 常见问题与说明](#-常见问题与说明)
+- [🔗 相关项目](#-相关项目)
 
 ---
 
@@ -68,6 +73,21 @@
 | **SpartanHost** | CUVIP 4837 线路，高防稳定建站 | 4837 | — | [官网直达](https://go.uukk.de/spartan) |
 | **Evoxt** | 吉隆坡 VM-0.5 / 4.29GHz EPYC / 联通 9929 + 移动 CMI 双时段实测 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/evoxt-kl-my-vm05-review/) | [官网直达](https://go.uukk.de/evoxt) |
 | **VMISS** | 洛杉矶 TRI 三网优化 / CN2GIA / 香港国际三机双时段实测 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/vmiss-us-la-tri-basic-review/) | [官网直达](https://go.uukk.de/vmiss) |
+
+---
+
+## 🏠 家宽 / ISP 精选
+
+适合 AI 服务、流媒体解锁与对 IP 属性敏感的场景。**注意：** 「住宅 IP / 双 ISP / ISP ASN」并非同一概念，部分商家禁止 80/443 建站或不提供退款，购买前务必先看条款与实测证据。
+
+| 服务商 | 线路与机房特点 | 状态 | 测评 | 购买 |
+|---|---|---|---|---|
+| **六六云** | 德国双 ISP / Net.Coffee·Aiip.si 双 100 分 / 晚高峰零盾直开 Claude | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/666clouds-de-isp-50m-review/) | [官网直达](https://go.uukk.de/666clouds) |
+| **NCCK** | 首尔原生住宅 IPv4 + CN2 双 IP（Pro 起）/ 22:00 晚高峰双时段实测 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/ncck-kr-residential-pro-review/) | [官网直达](https://go.uukk.de/ncck) |
+| **Yinnet 荫云** | 美国双 ISP $32/年续费同价 + 港/日/韩双 ISP 昼夜双时段实测 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/yinnet-us-isp-1-review/) | [官网直达](https://go.uukk.de/yin-net) |
+| **干杯CLOUD** | 加州 AT&T 家宽 / AI 与流媒体首测 / 禁建站不退款 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/ganbei-cloud-us-residential-vps-review/) | [官网直达](https://go.uukk.de/ganbei) |
+| **NovixLink** | 美国 NTT 双 ISP / 9929 + CMIN2；IP 属性待实测 | 待实测 | — | [官网直达](https://go.uukk.de/novixlink) |
+| **AetherCloud** | Residential IP / 1–2.5Gbps / 5+ 地区；线路待实测 | 待实测 | — | [官网直达](https://go.uukk.de/aethercloud) |
 
 ---
 
@@ -333,6 +353,14 @@
 - **链接是推广链接吗？** 部分「官网直达」链接为推广（affiliate）短链，通过它购买可能为 VPSKnow 带来佣金，不影响你的价格；收录与排序不以佣金为唯一标准，实测状态如实标注「已实测 / 待实测」。
 - **待实测是什么意思？** 该商家已收录但尚未完成 VPSKnow 实测流程，线路与 IP 属性以商家宣称为准，购买前请自行核实。
 - **更多问题**：见 [docs/faq.md](docs/faq.md)。
+
+---
+
+## 🔗 相关项目
+
+- [VPSKnow 官网](https://www.vpsknow.com) · [VPS 推荐榜单](https://www.vpsknow.com/vps-recommendations) · [IP 工具箱](https://www.vpsknow.com/ip-check)
+- [机场推荐清单（everett7623/airport-recommendations）](https://github.com/everett7623/airport-recommendations)
+- [收录与风险口径](docs/methodology.md) · [常见问题](docs/faq.md) · [每日同步说明](docs/sync-setup.md)
 
 ---
 

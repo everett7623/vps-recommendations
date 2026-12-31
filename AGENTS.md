@@ -34,6 +34,8 @@ Outbound purchase links are mostly `go.uukk.de` affiliate short links; keep them
 
 ## Rules
 
+- `scripts/sync-from-vpsknow.js` uses Node 24 native TypeScript stripping to import `_vpsknow/src/data/vpsProviders.ts` (and optional `reviews.ts` / `vpsRiskOverrides.ts` when `buildVpsStats` is exported).
+- `scripts/generate-readme.js` derives the display year dynamically from `data.version` (minimum `2027`), uses the evergreen repo path `everett7623/vps-recommendations`, and preserves `visitor-badge` `page_id=everett7623.vps-recommendations-2026` to retain historical view counts.
 - Never hand-edit `README.md` or `data/vps.json`; change the VPSKnow source data or the generator scripts, then regenerate.
 - Only use facts present in the source data. Do not invent prices, specs, or speed-test results. Keep 已实测 / 待实测 badges truthful.
 - Never commit secrets. Sync credentials live only in GitHub Actions Secrets (see docs/sync-setup.md). `_vpsknow/` is gitignored.
