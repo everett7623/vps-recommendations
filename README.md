@@ -3,11 +3,11 @@
 ![GitHub last commit](https://img.shields.io/github/last-commit/everett7623/vps-recommendations-2026)
 ![Stars](https://img.shields.io/github/stars/everett7623/vps-recommendations-2026?style=social)
 ![Forks](https://img.shields.io/github/forks/everett7623/vps-recommendations-2026?style=social)
-![Included](https://img.shields.io/badge/Included-88%20Providers-informational)
+![Included](https://img.shields.io/badge/Included-96%20Providers-informational)
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.vps-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
-> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 88 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-28）
+> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 96 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-31）
 > 如果这个项目对你有帮助，请点个 Star ⭐ 支持一下！
 >
 > 💡 **更全的图文评测、晚高峰实测与选购指南请访问：** [VPSKnow.com/vps-recommendations](https://www.vpsknow.com/vps-recommendations)
@@ -115,12 +115,13 @@
 
 原生住宅 / ISP IP 出口，适合 AI 服务、流媒体与需要干净 IP 属性的场景；注意部分商家限制建站端口。
 
-共 5 家。
+共 6 家。
 
 | 服务商 | 地区 | 特点 | 参考价格 | 购买 |
 |---|---|---|---|---|
 | **NovixLink** | 美国（洛杉矶/拉斯维加斯）/加拿大/德国 | NTT 双 ISP / 9929 + CMIN2 | 7.99CAD/月起 | [官网直达](https://go.uukk.de/novixlink) |
 | **NCCK** | 香港/韩国（首尔）/美国（洛杉矶） | 韩国原生住宅 IPv4 / Pro 起另含 CN2 优化 IPv4 | $9.90/月起（Pro $49.90/月） | [官网直达](https://go.uukk.de/ncck) |
+| **Yinnet 荫云** | 美国/日本/香港/新加坡/韩国/台湾/德/英等12地 | 双 ISP 住宅属性 IP / 美日港新多地区落地 | $6-16/月起（年付 $32/年起） | [官网直达](https://go.uukk.de/yin-net) |
 | **干杯CLOUD** | 美国（加州） | AT&T 家宽 / 禁 80 端口建站 | ¥138/月起 | [官网直达](https://go.uukk.de/ganbei) |
 | **WePC** | 美国/港台日新/英国/德国/澳大利亚 | 原生住宅 / 双 ISP 落地 | $10/月起（库存随区波动） | [官网直达](https://go.uukk.de/wepc) |
 | **AetherCloud** | 多地区（官网未列明） | Residential IP / 1–2.5Gbps / 5+ 地区 | $1.80/月起 | [官网直达](https://go.uukk.de/aethercloud) |
@@ -131,14 +132,17 @@
 
 欧洲、美国大厂与老牌云主机，适合建站、开发机与长期稳定运行，国内回程多为普通线路。
 
-共 18 家。
+共 21 家。
 
 | 服务商 | 地区 | 特点 | 参考价格 | 购买 |
 |---|---|---|---|---|
 | **Alwyzon** | 奥地利（维也纳） | AMD EPYC / DDR5 ECC / NVMe / 20TB 流量 | €4.49/月起（不含 VAT） | [官网直达](https://go.uukk.de/alwyzon) |
 | **Hetzner** | 德国/芬兰/美国/新加坡 | AMD EPYC / 欧洲多区域 | €4-500/月 | [官网直达](https://go.uukk.de/hetzner) |
+| **Akamai (Linode)** | 日/新/印尼/澳/美/加/巴西/英/德/法/荷/瑞典等全球25+机房 | 云大厂 / 按时计费 / EPYC NVMe / 10G 级国际口（16 机房已实测） | $5-960/月（8G $48/月） | [官网直达](https://www.linode.com/) |
 | **Netcup** | 新加坡/德国/荷兰/美国/奥地利 | 德国品质 / 免税 / 双栈千兆（DE €1 piko 已实测） | €2-50/月（活动 €1/月起） | [官网直达](https://go.uukk.de/netcup) |
 | **FREAKHOSTING** | 美国（洛杉矶/达拉斯/阿什本）/英国/德国等 | Ryzen 9 7950X / 50G NVMe / 10G（LA 已实测，不退款） | €2.49/月起（Premium €5.99/月起） | [官网直达](https://go.uukk.de/freakhosting) |
+| **NordvaCloud** | 香港/德国法兰克福 | AMD EPYC / NVMe / 香港 CMI 与欧洲大带宽 | €4.42/月起 | [官网直达](https://go.uukk.de/nordvacloud) |
+| **Haruka Network** | 英国（考文垂）/日本/香港 | EPYC Milan / 英国原生双栈 IPv4+IPv6 | $14.99/年起 | [官网直达](https://go.uukk.de/haruka) |
 | **Rabisu** | 土耳其/保加利亚/巴基斯坦/英国/德国/爱尔兰/美国/加拿大/澳大利亚/新加坡/香港 | 多地区 VPS / Aydin VPS x4 / 2C4G 40GB NVMe | $2.99/月起 | [官网直达](https://go.uukk.de/rabisu) |
 | **UpCloud** | 新/澳/美/英/德/荷/芬兰/瑞典等12国 | MaxIOPS SSD / 企业级稳定 | $7-200/月 | [官网直达](https://go.uukk.de/upcloud) |
 | **Vultr** | 日/韩/新/印/澳/美/英/德/荷等20国34机房 | 按小时计费 / 大厂 / 多机房 | $2.50-640/月 | [官网直达](https://go.uukk.de/vultr) |
@@ -160,7 +164,7 @@
 
 低价年付与入门练手机，适合轻量服务、备用节点与学习用途；年付前先看续费价格。
 
-共 10 家。
+共 14 家。
 
 | 服务商 | 地区 | 特点 | 参考价格 | 购买 |
 |---|---|---|---|---|
@@ -174,6 +178,10 @@
 | **Realtoxmedia** | 德国（费尔贝特） | 大带宽 / 存储优化 / 媒体 | $3/月起 | [官网直达](https://go.uukk.de/realtoxmedia) |
 | **GreenCloudVPS** | 香港/日本/新加坡/美国/加拿大/英国/德国/荷兰/法国等12国 | 多机房 / 高性能 / 促销频繁 | $20-150/年 | [官网直达](https://go.uukk.de/greencloudvps) |
 | **ColoCrossing** | 美国/加拿大/爱尔兰 | 老牌自营机房 / 活动年付高性价比（LA $11.11/年已实测） | $10-50/年 | [官网直达](https://go.uukk.de/ccs) |
+| **DesiVPS** | 美国（圣何塞/洛杉矶）/荷兰/印度 | KVM 真 SSD / 10Gbps 双栈 / 年付不限流量档 | $18.99-40/年 | [官网直达](https://go.uukk.de/desivps) |
+| **LayerOne** | 美国（佛州坦帕） | Xeon Gold / 2.3Gbps 美欧大口 / 原生美区 IP | $15.12-50.40/年 | [官网直达](https://go.uukk.de/layerone) |
+| **Ravnix** | 美国（亚特兰大） | EPYC 7702 / 高 IOPS NVMe / /56 双栈 | $12-23/年起 | [官网直达](https://go.uukk.de/ravnix) |
+| **ServerHost** | 美国（纽约水牛城/芝加哥/达拉斯等） | 不限流量 KVM / 开放嵌套虚拟化 / 25 端口可通 | $42.99/年（4C8G 优惠档） | [官网直达](https://go.uukk.de/vpshostingservice) |
 
 ---
 
@@ -253,6 +261,13 @@
 
 | 测评 | 关注点 | 链接 |
 |---|---|---|
+| Akamai (Linode) 多伦多（8GB $48/月）测评 | $48/月 · 纽约 8.46G / 6 库精准多伦多 / 8G 盘 / 旧代 7642 / 60 分高风险 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-toronto-8gb-review/) |
+| Akamai (Linode) 斯德哥尔摩（8GB $48/月）测评 | $48/月 · 12.8G 干线 / 7.22G 盘 / 14/14 零丢包 / 单线程 0–2M / CF 97 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-stockholm-8gb-review/) |
+| Akamai (Linode) 圣保罗（8GB $48/月）测评 | $48/月 · 拉美无溢价 / 满血 GB6 3664 / 智利 4G / 绕美 322ms / CF 96 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-saopaulo-8gb-review/) |
+| Akamai (Linode) 阿姆斯特丹（8GB $48/月）测评 | $48/月 · AMS 20.8G / Net.Coffee 87 / 仅 2/14 丢包 / GB6 2423 / CF 96 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-amsterdam-8gb-review/) |
+| Akamai (Linode) 纽瓦克（8GB $48/月）测评 | $48/月 · 纽约 9.06G / 98.1k IOPS / 美区 Netflix / 老段 57 分 / CF 92 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-newark-8gb-review/) |
+| Akamai (Linode) 巴黎（8GB $48/月）测评 | $48/月 · 19.6G 欧陆口 / 98.3k IOPS / 9.94G 盘 / Disney+ 屏蔽 / CF 96 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-paris-8gb-review/) |
+| Akamai (Linode) 雅加达（8GB $48/月）测评 | $48/月 · 9.89G NVMe / 狮城 9G / 7 大全解 [ID] / 电联绕路 / CF 96 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-jakarta-8gb-review/) |
 | FREAKHOSTING 洛杉矶 Premium VPS PVPS-1（€5.99/月）测评 | €5.99/月 · 7950X3D / 140k IOPS / LA 8.59G / VPS 不退款 / CF 95 | [查看测评](https://www.vpsknow.com/reviews/vps/freakhosting-la-pvps1-review/) |
 | Netcup 德国纽伦堡 VPS piko G11s（€1/月）测评 | €1/月 · 30G 29.8k / 双栈千兆零衰减 / IPv6 解锁 / CF 98 | [查看测评](https://www.vpsknow.com/reviews/vps/netcup-de-piko-1eur-review/) |
 | Akamai (Linode) 悉尼（8GB $48/月）测评 | $48/月 · 104k IOPS / 仅 ~1G 口 / 广移动 134ms / Scamalytics 63 / 8/13 丢包 | [查看测评](https://www.vpsknow.com/reviews/vps/akamai-sydney-8gb-review/) |

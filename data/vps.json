@@ -1,14 +1,14 @@
 {
-  "version": "2026-12-28",
+  "version": "2026-12-31",
   "source": "VPSKnow (https://www.vpsknow.com/vps-recommendations)",
   "stats": [
     {
-      "value": "88",
-      "label": "收录服务商"
+      "value": "96",
+      "label": "收录服务商（28 家已测）"
     },
     {
-      "value": "45",
-      "label": "篇实测测评"
+      "value": "54",
+      "label": "篇实测测评（含归档）"
     },
     {
       "value": "30+",
@@ -104,11 +104,32 @@
   ],
   "residential": [
     {
+      "name": "六六云",
+      "url": "https://go.uukk.de/666clouds",
+      "desc": "德国双 ISP / Net.Coffee·Aiip.si 双 100 分 / 晚高峰零盾直开 Claude",
+      "badge": "已实测",
+      "reviewUrl": "https://www.vpsknow.com/reviews/vps/666clouds-de-isp-50m-review/"
+    },
+    {
       "name": "NCCK",
       "url": "https://go.uukk.de/ncck",
       "desc": "首尔原生住宅 IPv4 + CN2 双 IP（Pro 起）/ 22:00 晚高峰双时段实测",
       "badge": "已实测",
       "reviewUrl": "https://www.vpsknow.com/reviews/vps/ncck-kr-residential-pro-review/"
+    },
+    {
+      "name": "Yinnet 荫云",
+      "url": "https://go.uukk.de/yin-net",
+      "desc": "美国双 ISP $32/年续费同价 + 港/日/韩双 ISP 昼夜双时段实测",
+      "badge": "已实测",
+      "reviewUrl": "https://www.vpsknow.com/reviews/vps/yinnet-us-isp-1-review/"
+    },
+    {
+      "name": "干杯CLOUD",
+      "url": "https://go.uukk.de/ganbei",
+      "desc": "加州 AT&T 家宽 / AI 与流媒体首测 / 禁建站不退款",
+      "badge": "已实测",
+      "reviewUrl": "https://www.vpsknow.com/reviews/vps/ganbei-cloud-us-residential-vps-review/"
     },
     {
       "name": "NovixLink",
@@ -121,13 +142,6 @@
       "url": "https://go.uukk.de/aethercloud",
       "desc": "Residential IP / 1–2.5Gbps / 5+ 地区；线路待实测",
       "badge": "待实测"
-    },
-    {
-      "name": "干杯CLOUD",
-      "url": "https://go.uukk.de/ganbei",
-      "desc": "加州 AT&T 家宽 / AI 与流媒体首测 / 禁建站不退款",
-      "badge": "已实测",
-      "reviewUrl": "https://www.vpsknow.com/reviews/vps/ganbei-cloud-us-residential-vps-review/"
     }
   ],
   "nat": [
@@ -613,6 +627,23 @@
         ]
       },
       {
+        "name": "Yinnet 荫云",
+        "url": "https://go.uukk.de/yin-net",
+        "regionText": "美国/日本/香港/新加坡/韩国/台湾/德/英等12地",
+        "feature": "双 ISP 住宅属性 IP / 美日港新多地区落地",
+        "price": "$6-16/月起（年付 $32/年起）",
+        "codes": [
+          "us",
+          "jp",
+          "hk",
+          "sg",
+          "kr",
+          "tw",
+          "de",
+          "gb"
+        ]
+      },
+      {
         "name": "干杯CLOUD",
         "url": "https://go.uukk.de/ganbei",
         "regionText": "美国（加州）",
@@ -675,6 +706,25 @@
         ]
       },
       {
+        "name": "Akamai (Linode)",
+        "url": "https://www.linode.com/",
+        "regionText": "日/新/印尼/澳/美/加/巴西/英/德/法/荷/瑞典等全球25+机房",
+        "feature": "云大厂 / 按时计费 / EPYC NVMe / 10G 级国际口（16 机房已实测）",
+        "price": "$5-960/月（8G $48/月）",
+        "codes": [
+          "jp",
+          "sg",
+          "au",
+          "us",
+          "ca",
+          "gb",
+          "de",
+          "fr",
+          "nl",
+          "se"
+        ]
+      },
+      {
         "name": "Netcup",
         "url": "https://go.uukk.de/netcup",
         "regionText": "新加坡/德国/荷兰/美国/奥地利",
@@ -698,6 +748,29 @@
           "us",
           "gb",
           "de"
+        ]
+      },
+      {
+        "name": "NordvaCloud",
+        "url": "https://go.uukk.de/nordvacloud",
+        "regionText": "香港/德国法兰克福",
+        "feature": "AMD EPYC / NVMe / 香港 CMI 与欧洲大带宽",
+        "price": "€4.42/月起",
+        "codes": [
+          "hk",
+          "de"
+        ]
+      },
+      {
+        "name": "Haruka Network",
+        "url": "https://go.uukk.de/haruka",
+        "regionText": "英国（考文垂）/日本/香港",
+        "feature": "EPYC Milan / 英国原生双栈 IPv4+IPv6",
+        "price": "$14.99/年起",
+        "codes": [
+          "gb",
+          "jp",
+          "hk"
         ]
       },
       {
@@ -1028,6 +1101,48 @@
           "us",
           "ca",
           "ie"
+        ]
+      },
+      {
+        "name": "DesiVPS",
+        "url": "https://go.uukk.de/desivps",
+        "regionText": "美国（圣何塞/洛杉矶）/荷兰/印度",
+        "feature": "KVM 真 SSD / 10Gbps 双栈 / 年付不限流量档",
+        "price": "$18.99-40/年",
+        "codes": [
+          "us",
+          "nl",
+          "in"
+        ]
+      },
+      {
+        "name": "LayerOne",
+        "url": "https://go.uukk.de/layerone",
+        "regionText": "美国（佛州坦帕）",
+        "feature": "Xeon Gold / 2.3Gbps 美欧大口 / 原生美区 IP",
+        "price": "$15.12-50.40/年",
+        "codes": [
+          "us"
+        ]
+      },
+      {
+        "name": "Ravnix",
+        "url": "https://go.uukk.de/ravnix",
+        "regionText": "美国（亚特兰大）",
+        "feature": "EPYC 7702 / 高 IOPS NVMe / /56 双栈",
+        "price": "$12-23/年起",
+        "codes": [
+          "us"
+        ]
+      },
+      {
+        "name": "ServerHost",
+        "url": "https://go.uukk.de/vpshostingservice",
+        "regionText": "美国（纽约水牛城/芝加哥/达拉斯等）",
+        "feature": "不限流量 KVM / 开放嵌套虚拟化 / 25 端口可通",
+        "price": "$42.99/年（4C8G 优惠档）",
+        "codes": [
+          "us"
         ]
       }
     ],
@@ -1419,6 +1534,76 @@
     }
   ],
   "reviewTracks": [
+    {
+      "title": "Akamai (Linode) 多伦多（8GB $48/月）测评",
+      "desc": "记录加拿大多伦多 4C EPYC 7642 / 8G / 160G NVMe / 5TB 双栈（AS63949）昼夜实测：纽约双栈 5.36/8.46G、欧陆 2.93G、1M 8.06G 盘、6 库精准多伦多；但同价交付旧代 7642（4K 55.1k）、172.105 老段 Scamalytics 60 高风险且 CF 82–90 拦 Claude。",
+      "focus": [
+        "$48/月 · 纽约 8.46G",
+        "6 库精准多伦多 / 8G 盘",
+        "旧代 7642 / 60 分高风险"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-toronto-8gb-review/"
+    },
+    {
+      "title": "Akamai (Linode) 斯德哥尔摩（8GB $48/月）测评",
+      "desc": "记录瑞典斯德哥尔摩 4C EPYC 7713 / 8G / 160G NVMe / 5TB 双栈（AS63949）昼夜实测：阿姆斯特丹双栈 12.8G、7.22G NVMe（顺序写 7.11G）、6 库精准瑞典且 16 机房唯一晚高峰 14/14 大陆探针 0% 丢包；但晚高峰单线程 0–2M 且 CF 97 拦 Claude。",
+      "focus": [
+        "$48/月 · 12.8G 干线",
+        "7.22G 盘 / 14/14 零丢包",
+        "单线程 0–2M / CF 97"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-stockholm-8gb-review/"
+    },
+    {
+      "title": "Akamai (Linode) 圣保罗（8GB $48/月）测评",
+      "desc": "记录巴西圣保罗 4C EPYC 7713 / 8G / 160G NVMe / 5TB 双栈（AS63949）昼夜实测：与欧美同价无溢价、满血 GB6 3664、4K 96.4k IOPS、智利 4.02G / 本地双时段 562M、Scamalytics 24 / Net.Coffee 82；但国内绕美 322–392ms 且 CF 96 拦 Claude。",
+      "focus": [
+        "$48/月 · 拉美无溢价",
+        "满血 GB6 3664 / 智利 4G",
+        "绕美 322ms / CF 96"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-saopaulo-8gb-review/"
+    },
+    {
+      "title": "Akamai (Linode) 阿姆斯特丹（8GB $48/月）测评",
+      "desc": "记录荷兰阿姆斯特丹 4C EPYC 7713 / 8G / 160G NVMe / 5TB 双栈（AS63949）昼夜实测：本地 100G 20.8G、伦敦 7.29G、Net.Coffee 87 纯净（16 机房领先）且晚高峰仅 2/14 丢包；但 GB6 2423 偏低、跨洋发送偏弱且 CF 96 拦 Claude。",
+      "focus": [
+        "$48/月 · AMS 20.8G",
+        "Net.Coffee 87 / 仅 2/14 丢包",
+        "GB6 2423 / CF 96"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-amsterdam-8gb-review/"
+    },
+    {
+      "title": "Akamai (Linode) 纽瓦克（8GB $48/月）测评",
+      "desc": "记录美东纽瓦克 4C EPYC 7713 / 8G / 160G NVMe / 5TB 双栈（AS63949）昼夜实测：纽约双栈 5.51/9.06G、伦敦 3.10G、4K 98.1k IOPS / 8.81G NVMe、6 库 100% 原生新泽西且完整解锁美区 Netflix/MetaAI；但 69.164 老段 Scamalytics 57、GB6 2793 偏低且 CF 92 拦 Claude。",
+      "focus": [
+        "$48/月 · 纽约 9.06G",
+        "98.1k IOPS / 美区 Netflix",
+        "老段 57 分 / CF 92"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-newark-8gb-review/"
+    },
+    {
+      "title": "Akamai (Linode) 巴黎（8GB $48/月）测评",
+      "desc": "记录法国巴黎 4C EPYC 7713 / 8G / 160G NVMe / 5TB 双栈（AS63949）昼夜实测：阿姆斯特丹 19.6G / 伦敦 8.21G / 纽约 3.14G 旗舰跨洲带宽、4K 98.3k IOPS / 9.94 GB/s NVMe、Scamalytics 24 / Net.Coffee 81 纯净；但晚高峰大陆拥塞、Disney+ 屏蔽且 CF 96 拦 Claude。",
+      "focus": [
+        "$48/月 · 19.6G 欧陆口",
+        "98.3k IOPS / 9.94G 盘",
+        "Disney+ 屏蔽 / CF 96"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-paris-8gb-review/"
+    },
+    {
+      "title": "Akamai (Linode) 雅加达（8GB $48/月）测评",
+      "desc": "记录印尼雅加达 4C EPYC 7713 / 8G / 160G NVMe / 5TB 双栈（AS63949）昼夜实测：9.89 GB/s NVMe（4K 83.1k IOPS）、新加坡双栈 3.89/9.05G、104.64 新段 7 大流媒体全原生解锁 [ID]、移动 60–92ms（白天 235M）；但电联绕 NTT/TATA 246–452ms、晚高峰大陆拥塞且 CF 96 拦 Claude。",
+      "focus": [
+        "$48/月 · 9.89G NVMe",
+        "狮城 9G / 7 大全解 [ID]",
+        "电联绕路 / CF 96"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-jakarta-8gb-review/"
+    },
     {
       "title": "FREAKHOSTING 洛杉矶 Premium VPS PVPS-1（€5.99/月）测评",
       "desc": "记录洛杉矶 1C Ryzen 9 7950X3D / 2G DDR5 / 50G NVMe / 10Gbps 不限流纯 IPv4（€5.99/月、年付 €5.09/月，商家长期送测，AS215703）昼夜双时段实测：单核 GB6 2399、4K 140.5k IOPS / 64M fsync 1024 MB/s、LA 本地 8.59 Gbps；同时披露 VPS 不可退款、LA 无防火墙面板、Cogent 普通线广移绕路 ~308ms 与 CF 95 拦 Claude。",
@@ -1860,5 +2045,5 @@
       "href": "https://www.vpsknow.com/reviews/vps/hetzner-cx22-review/"
     }
   ],
-  "total": 88
+  "total": 96
 }
