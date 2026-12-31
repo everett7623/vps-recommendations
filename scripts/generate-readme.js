@@ -184,15 +184,21 @@ lines.push('本项目数据与文档采用 [CC BY-NC-SA 4.0](https://creativecom
 lines.push('');
 
 const readme = lines.join('\n');
+const ogPath = join(root, 'public', 'og-image.svg');
+const ogCurrent = readFileSync(ogPath, 'utf8');
+const ogNext = ogCurrent
+  .replace(/VPS 推荐清单 \d{4}/g, `VPS 推荐清单 ${DISPLAY_YEAR}`)
+  .replace(/\d{4} 精选索引/g, `${DISPLAY_YEAR} 精选索引`);
 
 if (checkOnly) {
   const current = readFileSync(join(root, 'README.md'), 'utf8');
-  if (current !== readme) {
-    console.error('README.md is out of date. Run: node scripts/generate-readme.js');
+  if (current !== readme || ogCurrent !== ogNext) {
+    console.error('Generated files are out of date. Run: node scripts/generate-readme.js');
     process.exit(1);
   }
-  console.log('README.md is up to date.');
+  console.log('README.md and public/og-image.svg are up to date.');
 } else {
   writeFileSync(join(root, 'README.md'), readme);
-  console.log(`Wrote README.md (${readme.length} chars, ${data.total} providers).`);
+  if (ogCurrent !== ogNext) writeFileSync(ogPath, ogNext);
+  console.log(`Wrote README.md (${readme.length} chars, ${data.total} providers, year=${DISPLAY_YEAR}).`);
 }
